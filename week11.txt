@@ -1,0 +1,52 @@
+touch sıla.sh       ./sıla.sh.. sıla adında dosya
+chmod +x sıla.sh.....  tek seferlik dosya çalıştırması
+cat > sıla.sh veya nano sıla.s
+
+
+
+
+- isminizi girin(read)??
+
+- yaşınızı girin..
+ali sen 20 yaşındasın
+
+echo "ismini gir"
+read ad
+echo "yaşını gir"
+read yas
+echo "$ad sen $yas yaşındasın
+echo "Birinci sayıyı girin:"
+read x
+
+echo "İkinci sayıyı girin:"
+read y
+echo "işlem seç 1 toplam..."
+echo "işlem seç 2 çıkarma..."
+echo "işlem seç 3 çarpma..."
+echo "işlem seç 4 bölme..."
+read z
+if [ $z -eq '1' ]; then
+  echo "sonuc: $((x+y))"
+elif  [ $z -eq '2' ]; then
+  echo "sonuc: $((x-y))"
+  elif  [ $z -eq '3' ]; then
+  echo "sonuc: $((x*y))"
+  elif  [ $z -eq '4' ]; then
+  echo "sonuc: $((x/y))"
+else
+  echo "lütfen bir sayi seç"
+fi
+
+echo "A içın bir değer gir(0-1)"
+read a
+echo "b içın bir değer gir(0-1)"
+read b
+echo "mantıksal operator için bir deger gir(1-&&,2- ,"3-!)"
+read c 
+
+if [ c -eg '1' ]; then
+  echo $((A&& B))
+elif [ c -eg '2' ]; then
+  echo (A ||B)
+elif [ c -eg '3' ]; then
+  ????????
